@@ -37,9 +37,5 @@ Your payloads stay on your own server. NestJS, Next.js, SQLite and Docker Compos
 
 <img src="assets/stack.svg" alt="Tech stack: TypeScript, Next.js, React, NestJS, GraphQL, FastAPI, Python, MongoDB, PostgreSQL, pgvector, SQLite, Claude API, YOLOv8, RAG, Docker, Caddy, Vercel" width="100%">
 
-## About me
-
-- 🇺🇿 From Uzbekistan, studying and building in Korea · Korean (TOPIK II level 5) and English
-- 📄 Story of my university years: [ali-bufs.vercel.app](https://ali-bufs.vercel.app/)
 
 Open to feedback, issues and pull requests.
