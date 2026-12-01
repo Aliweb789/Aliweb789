@@ -1,13 +1,12 @@
 <img src="assets/banner.svg" alt="ALI_ — Eldorbek Alijonov, Full Stack & AI Engineer" width="100%">
 
 <p align="center">
-  <img src="assets/status.svg" alt="Open to full-stack and AI engineering roles. Busan, Korea. Korean and English." width="100%">
+  <img src="assets/status.svg" alt="Open to full-stack and AI engineering roles." width="100%">
 </p>
 
 ### Hi, I'm Ali (Eldorbek Alijonov)
 
 I build full-stack web apps with real AI features inside them, and I ship them to production myself: design, API, frontend, AI, deployment.
-Computer Engineering student at Busan University of Foreign Studies, based in Korea.
 
 ## Current project
 

@@ -13,7 +13,7 @@
   <rect width="1280" height="300" rx="18" fill="url(#glow)"/>
   <text x="64" y="128" font-family="Space Grotesk, Segoe UI, Helvetica, Arial, sans-serif" font-size="84" font-weight="700" fill="#f2efe7" letter-spacing="-2">ALI<tspan fill="#c6f24e">_</tspan></text>
   <text x="64" y="180" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="30" font-weight="600" fill="#f2efe7">Eldorbek Alijonov</text>
-  <text x="64" y="220" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="22" fill="#a9a9a2">Full Stack &amp; AI Engineer · building in Korea</text>
+  <text x="64" y="220" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="22" fill="#a9a9a2">Full Stack &amp; AI Engineer</text>
   <g font-family="JetBrains Mono, SFMono-Regular, Menlo, Consolas, monospace" font-size="17" fill="#c6f24e">
     <rect x="760" y="96" width="196" height="40" rx="20" fill="none" stroke="#c6f24e" stroke-opacity="0.5"/>
     <text x="858" y="122" text-anchor="middle">Next.js · NestJS</text>
