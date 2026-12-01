@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="220" viewBox="0 0 440 220" role="img" aria-label="Gadgetly Vision: YOLOv8 model that finds screen cracks and scratches in listing photos. Test mAP50 0.739.">
+<rect x="0.5" y="0.5" width="439" height="219" rx="14" fill="#101114" stroke="#2a2c31"/>
+<rect x="0" y="0" width="5" height="220" rx="2" fill="#c6f24e" fill-opacity="0.9"/>
+<text x="28" y="40" font-family="JetBrains Mono, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#c6f24e" letter-spacing="1">COMPUTER VISION</text>
+<text x="28" y="72" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="24" font-weight="700" fill="#f2efe7">Gadgetly Vision</text>
+<text x="28" y="102" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" fill="#a9a9a2">YOLOv8 model that finds screen cracks and scratches</text>
+<text x="28" y="123" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" fill="#a9a9a2">in listing photos. Test mAP50 0.739.</text>
+<rect x="28" y="170" width="62" height="24" rx="12" fill="none" stroke="#c6f24e" stroke-opacity="0.45"/>
+<text x="59" y="186" text-anchor="middle" font-family="JetBrains Mono, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#c6f24e">YOLOv8</text>
+<rect x="98.4" y="170" width="62" height="24" rx="12" fill="none" stroke="#c6f24e" stroke-opacity="0.45"/>
+<text x="130" y="186" text-anchor="middle" font-family="JetBrains Mono, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#c6f24e">Python</text>
+<text x="416" y="40" text-anchor="end" font-family="JetBrains Mono, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#a9a9a2">part of Gadgetly</text>
+</svg>

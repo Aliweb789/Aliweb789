@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="300" viewBox="0 0 880 300" role="img" aria-label="Hookpit: a self-hostable webhook inspector. Catch, inspect, replay and mock webhooks.">
+<rect x="0.5" y="0.5" width="879" height="299" rx="16" fill="#101114" stroke="#2a2c31"/>
+<defs><radialGradient id="g" cx="90%" cy="0%" r="70%"><stop offset="0" stop-color="#c6f24e" stop-opacity="0.14"/><stop offset="1" stop-color="#c6f24e" stop-opacity="0"/></radialGradient></defs>
+<rect width="880" height="300" rx="16" fill="url(#g)"/>
+<text x="36" y="52" font-family="JetBrains Mono, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#c6f24e" letter-spacing="1">CURRENT PROJECT · OPEN SOURCE · MIT</text>
+<text x="36" y="100" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="44" font-weight="700" fill="#f2efe7" letter-spacing="-1">Hookpit</text>
+<text x="36" y="134" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="16" fill="#a9a9a2">A self-hostable webhook inspector. Get a</text>
+<text x="36" y="158" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="16" fill="#a9a9a2">URL, catch any HTTP request, watch it</text>
+<text x="36" y="182" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="16" fill="#a9a9a2">arrive live, replay it to your app and</text>
+<text x="36" y="206" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="16" fill="#a9a9a2">mock the response.</text>
+<rect x="36" y="236" width="57" height="28" rx="14" fill="#c6f24e" fill-opacity="0.12" stroke="#c6f24e" stroke-opacity="0.5"/>
+<text x="64" y="255" text-anchor="middle" font-family="JetBrains Mono, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" fill="#c6f24e">Catch</text>
+<rect x="103.0" y="236" width="65" height="28" rx="14" fill="#c6f24e" fill-opacity="0.12" stroke="#c6f24e" stroke-opacity="0.5"/>
+<text x="135" y="255" text-anchor="middle" font-family="JetBrains Mono, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" fill="#c6f24e">Replay</text>
+<rect x="177.8" y="236" width="49" height="28" rx="14" fill="#c6f24e" fill-opacity="0.12" stroke="#c6f24e" stroke-opacity="0.5"/>
+<text x="202" y="255" text-anchor="middle" font-family="JetBrains Mono, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" fill="#c6f24e">Mock</text>
+<rect x="237.0" y="236" width="151" height="28" rx="14" fill="#c6f24e" fill-opacity="0.12" stroke="#c6f24e" stroke-opacity="0.5"/>
+<text x="312" y="255" text-anchor="middle" font-family="JetBrains Mono, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" fill="#c6f24e">Verify signatures</text>
+<rect x="470" y="40" width="374" height="220" rx="12" fill="#0a0b0d" stroke="#2a2c31"/>
+<circle cx="490" cy="60" r="5" fill="#ff5f56"/><circle cx="508" cy="60" r="5" fill="#ffbd2e"/><circle cx="526" cy="60" r="5" fill="#27c93f"/>
+<text x="490" y="98" font-family="JetBrains Mono, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" fill="#f2efe7">$ curl -X POST hookpit.dev/h/3fa5…</text>
+<text x="490" y="121" font-family="JetBrains Mono, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" fill="#a9a9a2">    -d &#x27;{&quot;type&quot;:&quot;payment.succeeded&quot;}&#x27;</text>
+<text x="490" y="144" font-family="JetBrains Mono, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" fill="#a9a9a2"></text>
+<text x="490" y="167" font-family="JetBrains Mono, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" fill="#c6f24e">{&quot;ok&quot;:true,&quot;id&quot;:&quot;8b0a617e-…&quot;}</text>
+<text x="490" y="190" font-family="JetBrains Mono, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" fill="#a9a9a2"></text>
+<text x="490" y="213" font-family="JetBrains Mono, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" fill="#c6f24e">● captured · signature valid ✓</text>
+<text x="490" y="236" font-family="JetBrains Mono, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" fill="#a9a9a2">▸ replay   ▸ edit   ▸ mock</text>
+</svg>

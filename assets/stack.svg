@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="244" viewBox="0 0 880 244" role="img" aria-label="Tech stack: TypeScript, Next.js, React, NestJS, GraphQL, FastAPI, Python, MongoDB, PostgreSQL, pgvector, SQLite, Claude API, YOLOv8, RAG, Docker, Caddy, Vercel">
+<rect x="0.5" y="0.5" width="879" height="243" rx="14" fill="#101114" stroke="#2a2c31"/>
+<text x="28" y="50" font-family="JetBrains Mono, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#a9a9a2" letter-spacing="1">FRONTEND</text>
+<rect x="150" y="30" width="100" height="30" rx="15" fill="#1a1c20" stroke="#2a2c31"/>
+<text x="200" y="50" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13.5" fill="#f2efe7">TypeScript</text>
+<rect x="260" y="30" width="76" height="30" rx="15" fill="#1a1c20" stroke="#2a2c31"/>
+<text x="298" y="50" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13.5" fill="#f2efe7">Next.js</text>
+<rect x="346" y="30" width="60" height="30" rx="15" fill="#1a1c20" stroke="#2a2c31"/>
+<text x="376" y="50" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13.5" fill="#f2efe7">React</text>
+<text x="28" y="94" font-family="JetBrains Mono, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#a9a9a2" letter-spacing="1">BACKEND</text>
+<rect x="150" y="74" width="68" height="30" rx="15" fill="#1a1c20" stroke="#2a2c31"/>
+<text x="184" y="94" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13.5" fill="#f2efe7">NestJS</text>
+<rect x="228" y="74" width="76" height="30" rx="15" fill="#1a1c20" stroke="#2a2c31"/>
+<text x="266" y="94" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13.5" fill="#f2efe7">GraphQL</text>
+<rect x="314" y="74" width="76" height="30" rx="15" fill="#1a1c20" stroke="#2a2c31"/>
+<text x="352" y="94" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13.5" fill="#f2efe7">FastAPI</text>
+<rect x="400" y="74" width="68" height="30" rx="15" fill="#1a1c20" stroke="#2a2c31"/>
+<text x="434" y="94" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13.5" fill="#f2efe7">Python</text>
+<text x="28" y="138" font-family="JetBrains Mono, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#a9a9a2" letter-spacing="1">DATA</text>
+<rect x="150" y="118" width="76" height="30" rx="15" fill="#1a1c20" stroke="#2a2c31"/>
+<text x="188" y="138" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13.5" fill="#f2efe7">MongoDB</text>
+<rect x="236" y="118" width="100" height="30" rx="15" fill="#1a1c20" stroke="#2a2c31"/>
+<text x="286" y="138" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13.5" fill="#f2efe7">PostgreSQL</text>
+<rect x="346" y="118" width="84" height="30" rx="15" fill="#1a1c20" stroke="#2a2c31"/>
+<text x="388" y="138" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13.5" fill="#f2efe7">pgvector</text>
+<rect x="440" y="118" width="68" height="30" rx="15" fill="#1a1c20" stroke="#2a2c31"/>
+<text x="474" y="138" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13.5" fill="#f2efe7">SQLite</text>
+<text x="28" y="182" font-family="JetBrains Mono, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#a9a9a2" letter-spacing="1">AI</text>
+<rect x="150" y="162" width="100" height="30" rx="15" fill="#1a1c20" stroke="#2a2c31"/>
+<text x="200" y="182" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13.5" fill="#f2efe7">Claude API</text>
+<rect x="260" y="162" width="68" height="30" rx="15" fill="#1a1c20" stroke="#2a2c31"/>
+<text x="294" y="182" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13.5" fill="#f2efe7">YOLOv8</text>
+<rect x="338" y="162" width="44" height="30" rx="15" fill="#1a1c20" stroke="#2a2c31"/>
+<text x="360" y="182" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13.5" fill="#f2efe7">RAG</text>
+<text x="28" y="226" font-family="JetBrains Mono, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#a9a9a2" letter-spacing="1">SHIP</text>
+<rect x="150" y="206" width="68" height="30" rx="15" fill="#1a1c20" stroke="#2a2c31"/>
+<text x="184" y="226" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13.5" fill="#f2efe7">Docker</text>
+<rect x="228" y="206" width="60" height="30" rx="15" fill="#1a1c20" stroke="#2a2c31"/>
+<text x="258" y="226" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13.5" fill="#f2efe7">Caddy</text>
+<rect x="298" y="206" width="68" height="30" rx="15" fill="#1a1c20" stroke="#2a2c31"/>
+<text x="332" y="226" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13.5" fill="#f2efe7">Vercel</text>
+</svg>
