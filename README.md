@@ -37,5 +37,8 @@ Your payloads stay on your own server. NestJS, Next.js, SQLite and Docker Compos
 
 <img src="assets/stack.svg" alt="Tech stack: TypeScript, Next.js, React, NestJS, GraphQL, FastAPI, Python, MongoDB, PostgreSQL, pgvector, SQLite, Claude API, YOLOv8, RAG, Docker, Caddy, Vercel" width="100%">
 
+## Writing
+
+I write about building Hookpit and what I learn along the way: storage limits, rate limiting, safe replay. Read it on [dev.to](https://dev.to/ali_cf6b5e18547f5a5fbd326).
 
 Open to feedback, issues and pull requests.
